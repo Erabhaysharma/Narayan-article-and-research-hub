@@ -1,0 +1,173 @@
+/* === NAVBAR === */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;              /* fixed navbar height */
+  background-color: #fff;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* === SIDEBAR === */
+.sidebar {
+  position: fixed;
+  top: 60px;                 /* offset by navbar height */
+  right: 0;
+  width: 25%;               /* sidebar takes 25% width */
+  height: calc(100vh - 60px);
+  background-color: #f9f9f9;
+  border-left: 1px solid #ccc;
+  overflow-y: auto;
+  padding: 10px;
+  box-sizing: border-box;
+  z-index: 999;
+}
+
+.main-body {
+  margin-right: 25%;         /* leave space for sidebar */
+  padding-top: 60px;         /* leave space for navbar */
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  font-size: 1px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+}
+
+.title-text {
+  display: inline-block;
+  font-size: 16px;
+}
+
+.section-content {
+  margin-top: 10px;
+}
+
+.category-item {
+  margin-bottom: 8px;
+}
+
+.slider {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.slide {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin: 0 10px;
+}
+
+.thumbnail {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.nav-btn {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.author-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.author-item:hover {
+  background-color: #f0f0f0;
+}
+
+.author-name {
+  font-weight: bold;
+}
+
+.author-count {
+  color: #555;
+}
+
+/* === MOBILE RESPONSIVENESS: Instagram Stories Style === */
+@media (max-width: 768px) {
+  .sidebar {
+    position: relative;
+    top: 0;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    border-left: none;
+   /* border-bottom: 1px solid #ccc;*/
+    overflow-x: auto;
+    padding: 10px 0;      
+        /* ✅ remove extra space at top */
+  }
+
+  .main-body {
+    margin-right: 0;
+    padding-top: 60px;        /* still respect navbar */
+  }
+
+  .section {
+    flex: 1;
+    margin: 0;
+    text-align: center;
+  }
+
+  .section-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    /*background-color: #fff;
+    border: 2px solid #ddd;*/
+    margin-left: 10px;
+    cursor: pointer;
+    overflow: hidden;         /* ✅ ensures image fits circle */
+  }
+.title-text {
+  display: inline-block;
+  font-size: 12px;
+}
+
+  
+
+  .section-content {
+    display: none;            /* ✅ hide details on mobile */
+  }
+}

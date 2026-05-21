@@ -1,0 +1,111 @@
+{
+  "articles": [
+    { 
+      "id": 1,
+      "title": "Future of Quantum AI",
+      "category": "AI",
+      "content": "Quantum AI is the next big revolution in computing...",
+      "thumbnail": "https://images.unsplash.com/photo-1677442136019-21780ecad995",
+      "tags": ["AI","Quantum","Technology"],
+      "citations": [
+        {
+          "author": "John Doe",
+          "title": "Quantum Computiang Research",
+          "year": "2023",
+          "url": "https://example.com"
+        } 
+      ],
+      "status": "draft"
+    },
+
+    { 
+      "id": 2,
+      "title": "Impact of Climate Change on Agriculture",
+      "category": "Environment",
+      "content": "Climate change is significantly affecting global agriculture and food security...",
+      "thumbnail": "https://images.unsplash.com/photo-1509395176047-4a66953fd231",
+      "tags": ["Climate","Agriculture","Environment"],
+      "citations": [
+        {
+          "author": "UN Report",
+          "title": "Climate and Food Security",
+          "year": "2022",
+          "url": "https://example.com"
+        }
+      ],
+      "status": "draft"
+    },
+
+    { 
+      "id": 3,
+      "title": "Rise of Artificial General Intelligence",
+      "category": "AI",
+      "content": "Artificial General Intelligence aims to replicate human-like intelligence in machines...",
+      "thumbnail": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485",
+      "tags": ["AI","AGI","Technology"],
+      "citations": [
+        {
+          "author": "OpenAI Research",
+          "title": "AGI Development Trends",
+          "year": "2024",
+          "url": "https://example.com"
+        }
+      ],
+      "status": "published"
+    },
+
+    { 
+      "id": 4,
+      "title": "Blockchain Beyond Cryptocurrency",
+      "category": "Technology",
+      "content": "Blockchain technology is expanding beyond crypto into healthcare, finance, and logistics...",
+      "thumbnail": "https://images.unsplash.com/photo-1639322537228-f710d846310a",
+      "tags": ["Blockchain","Web3","Technology"],
+      "citations": [
+        {
+          "author": "Tech Journal",
+          "title": "Blockchain Use Cases",
+          "year": "2023",
+          "url": "https://example.com"
+        }
+      ],
+      "status": "published"
+    },
+
+    { 
+      "id": 5,
+      "title": "Mental Health in the Digital Age",
+      "category": "Health",
+      "content": "With increasing screen time, mental health challenges are becoming more common...",
+      "thumbnail": "https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f",
+      "tags": ["Mental Health","Wellness","Lifestyle"],
+      "citations": [
+        {
+          "author": "WHO",
+          "title": "Mental Health Report",
+          "year": "2023",
+          "url": "https://example.com"
+        }
+      ],
+      "status": "published"
+    },
+
+    { 
+      "id": 6,
+      "title": "Future of Space Exploration",
+      "category": "Science",
+      "content": "Private companies and governments are pushing the boundaries of space exploration...",
+      "thumbnail": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa",
+      "tags": ["Space","NASA","Science"],
+      "citations": [
+        {
+          "author": "NASA",
+          "title": "Mars Mission Plans",
+          "year": "2025",
+          "url": "https://example.com"
+        }
+      ],
+      "status": "published"
+    }
+  ]
+}

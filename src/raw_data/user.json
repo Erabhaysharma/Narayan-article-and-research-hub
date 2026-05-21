@@ -1,0 +1,24 @@
+[
+  {
+    "_id": "1",
+    "username": "sharma_ji",
+    "email": "sharma@example.com",
+    "password": "$2b$10$examplehashedpassword123456789",
+    "profile": {
+      "avatar": "https://via.placeholder.com/150",
+      "bio": "Web developer & AI enthusiast",
+      "createdAt": "2026-03-18T10:00:00Z"
+    }
+  },
+  {
+    "_id": "2",
+    "username": "rahul_dev",
+    "email": "rahul@example.com",
+    "password": "$2b$10$examplehashedpassword987654321",
+    "profile": {
+      "avatar": "https://via.placeholder.com/150",
+      "bio": "Frontend developer",
+      "createdAt": "2026-03-17T08:30:00Z"
+    }
+  }
+]
